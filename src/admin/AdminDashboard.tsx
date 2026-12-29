@@ -12,6 +12,7 @@ import { UseUsers } from "../contexts/UsersContext";
 import { UseTheme } from "../contexts/ThemeContext";
 import LearningProgress from "./LearningProgress";
 import PartnerPool from "./PartnerPool";
+import AdminVacancyMetrics from "./AdminVacancyMetrics";
 
 const TABS = [
   {
@@ -29,6 +30,10 @@ const TABS = [
   {
     id: "users", label: "USUARIOS",
     icon: (<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round"><circle cx="8" cy="6" r="3"/><path d="M2 17c0-3.3 2.7-6 6-6s6 2.7 6 6"/><circle cx="15" cy="7" r="2"/><path d="M18 17c0-2.2-1.3-4-3-5"/></svg>)
+  },
+  {
+    id: "vacancies", label: "VACANTES",
+    icon: (<svg viewBox="0 0 20 20" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round"><rect x="2.5" y="6" width="15" height="11" rx="1.5"/><path d="M7 6V4.5A1.5 1.5 0 018.5 3h3A1.5 1.5 0 0113 4.5V6"/><path d="M2.5 11h15M10 10v2"/></svg>)
   },
   {
     id: "coupons", label: "CUPONES",
@@ -281,6 +286,7 @@ const AdminDashboard = () => {
         {activeTab === "pool"   && <PartnerPool />}
         {activeTab === "sales"   && <SalesHistory allTickets={allTickets} />}
         {activeTab === "users"   && <UserList />}
+        {activeTab === "vacancies" && <AdminVacancyMetrics />}
         {activeTab === "coupons" && <CouponCreator />}
         {activeTab === "progress" && <LearningProgress />}
       </main>

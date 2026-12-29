@@ -39,6 +39,7 @@ const APPLICANT_STATUS_LABELS: Record<string, { label: string; color: string }> 
   filter_2:   { label: "Filtro 2 ✓",        color: "#818cf8" },
   filter_3:   { label: "Filtro 3 ✓",        color: "#6366f1" },
   contact:    { label: "Te contactaremos",   color: "#22c55e" },
+  hired:      { label: "Contratado",         color: "#eab308" },
   rejected:   { label: "No seleccionado",    color: "#f43f5e" },
 };
 

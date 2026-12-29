@@ -52,6 +52,7 @@ const APP_STATUS: Record<string, { label: string; color: string; bg: string; toa
   filter_2: { label: "Pasaste el filtro 2 ✓",            color: "#818cf8", bg: "rgba(129,140,248,0.1)", toastMsg: "¡Pasaste el segundo filtro!"              },
   filter_3: { label: "Pasaste el filtro 3 ✓",            color: "#6366f1", bg: "rgba(99,102,241,0.1)",  toastMsg: "¡Pasaste el tercer filtro!"               },
   contact:  { label: "La empresa se contactará contigo", color: "#22c55e", bg: "rgba(34,197,94,0.1)",   toastMsg: "¡La empresa se va a contactar con vos!"   },
+  hired:    { label: "¡Fuiste contratado!",              color: "#eab308", bg: "rgba(234,179,8,0.1)",   toastMsg: "¡Felicitaciones! Fuiste contratado"      },
   rejected: { label: "No fuiste seleccionado",           color: "#f43f5e", bg: "rgba(244,63,94,0.1)",   toastMsg: "Tu postulación no fue seleccionada"        },
 };
 
@@ -62,6 +63,7 @@ const STATUS_NOTES: Record<string, { freq: number; delay: number }[]> = {
   filter_2: [{ freq: 660, delay: 0 }, { freq: 880, delay: 0.12 }, { freq: 1100, delay: 0.24 }, { freq: 1320, delay: 0.36 }],
   filter_3: [{ freq: 660, delay: 0 }, { freq: 880, delay: 0.12 }, { freq: 1100, delay: 0.24 }, { freq: 1320, delay: 0.36 }, { freq: 1760, delay: 0.48 }],
   contact:  [{ freq: 523, delay: 0 }, { freq: 659, delay: 0.1  }, { freq: 784, delay: 0.2  }, { freq: 1047, delay: 0.3 }],
+  hired:    [{ freq: 523, delay: 0 }, { freq: 659, delay: 0.1  }, { freq: 784, delay: 0.2  }, { freq: 1047, delay: 0.3 }, { freq: 1319, delay: 0.4 }, { freq: 1568, delay: 0.5 }],
   rejected: [{ freq: 330, delay: 0 }, { freq: 262, delay: 0.2 }],
   default:  [{ freq: 523, delay: 0 }],
 };
